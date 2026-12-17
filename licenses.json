@@ -1,13 +1,17 @@
 {
   "version": 1,
-  "seq": 1,
-  "issued_at": "2026-12-17T16:14:48Z",
+  "seq": 2,
+  "issued_at": "2026-12-17T17:23:59Z",
   "grace_hours": 12.0,
   "clients": {
     "18-26-49-1B-A8-A5": {
       "status": "active",
       "note": "本机开发/测试电脑"
+    },
+    "52-54-00-D4-8F-99": {
+      "status": "active",
+      "note": "云电脑"
     }
   },
-  "signature": "9ZdvFpS4i4A+V4NcsDYR/ysBuqMGshFZ9UZ3/btE+2/Avh2edr5OXc96WSqOf9PaOnSSLAd+NsilrH7ZXi3DBA=="
+  "signature": "LCmfuLyRIsMxw1ilh8EkYiz+DCBB6fOiSoQDYkAF6dzDTvkwO5dPNEuUxTZ58LTAC691G4/BWVyUOk5x30mjDQ=="
 }
